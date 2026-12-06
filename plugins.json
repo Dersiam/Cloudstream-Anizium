@@ -1,0 +1,24 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/Dersiam/Cloudstream-Anizium/builds/Anizium.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Anizium",
+        "internalName": "Anizium",
+        "authors": [
+            "Community"
+        ],
+        "description": "Anizium - T\u00fcrk\u00e7e Altyaz\u0131l\u0131 & Dublajl\u0131 4K Anime \u0130zleme Platformu",
+        "fileSize": 22733,
+        "repositoryUrl": "https://github.com/Dersiam/Cloudstream-Anizium",
+        "language": "tr",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://x.anizium.co/assets/index/icon/favicon-32x32.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-b1e1f8c1d60bf08cf81826e92fa2e29cc4789d358b08f3267b8eb3c366099b1b"
+    }
+]
